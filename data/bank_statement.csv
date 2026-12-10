@@ -1,0 +1,14 @@
+payment_id,date,supplier_name,reference,paid_amount,remarks
+PAY001,2026-11-04,Shivneri Grain Traders,INV981,24800,NEFT settlement
+PAY002,2026-11-05,Krishna Dairy,inv-981,18350,Weekly settlement
+PAY003,2026-11-06,Konkan Agro,INV-000981,31400,Stock delivery
+PAY004,2026-11-08,Pragati Packaging,PKG120O,14600,Payment for cartons
+PAY005,2026-11-09,Western Oil Mills,INV1204,52300,NEFT settlement
+PAY006,2026-11-10,Sahyadri Foods,INV1301,52300,adj against CN 44 returns
+PAY007,2026-11-11,Satara Spice Co,INV721,12450,Bank settlement
+PAY008,2026-11-12,Nashik Produce,INV812,20300,Full settlement
+PAY009,2026-11-13,Pune Stationers,INV555,7600,Invoice number supplied by branch
+PAY010,2026-11-14,Mula Farm Supplies,TRF8840,9400,Invoice copy awaited
+PAY011,2026-11-15,Deccan Pulses,INV2091,29800,Less CN 99 per phone call
+PAY012,2026-11-16,Amba Tea Distributors,INV915,15000,We netted the damaged tins from CN-51 in this transfer
+PAY013,2026-11-17,Shree Cold Storage,INV509,17900,NEFT settlement

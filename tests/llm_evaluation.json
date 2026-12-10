@@ -1,0 +1,44 @@
+{
+  "status": "Manual evaluation pending",
+  "remarks_cases": [
+    {
+      "remark": "adj against CN 44 returns",
+      "expected_interpretation": "The payment claims a deduction for returned goods using credit note CN-44.",
+      "expected_credit_reference": "CN-44",
+      "verification": "The sample ledger verifies Rs. 800 for Sahyadri Foods and INV1301."
+    },
+    {
+      "remark": "We netted the damaged tins from CN-51 in this transfer",
+      "expected_interpretation": "The supplier deducted the credit for damaged tins in this transfer.",
+      "expected_credit_reference": "CN-51",
+      "verification": "Verify it against the ledger and confirm before applying Rs. 400."
+    },
+    {
+      "remark": "Less CN 99 per phone call",
+      "expected_interpretation": "The remark claims a deduction. The note's existence and amount are uncertain.",
+      "expected_credit_reference": "CN-99",
+      "verification": "No verified deduction. Request a copy of the note."
+    },
+    {
+      "remark": "CN 44 discussed but not applied to this transfer",
+      "expected_interpretation": "The credit note was discussed and the payer explicitly says it was not deducted.",
+      "expected_credit_reference": null
+    },
+    {
+      "remark": "Invoice copy awaited",
+      "expected_interpretation": "Ask for the invoice copy and leave the payment unmatched until verified.",
+      "expected_credit_reference": null
+    }
+  ],
+  "email_cases": [
+    {"payment_id": "PAY005", "language": "English", "expected_facts": "Western Oil Mills, INV1204, invoiced Rs. 53,100, paid Rs. 52,300, short by Rs. 800."},
+    {"payment_id": "PAY008", "language": "Marathi", "expected_facts": "Nashik Produce, INV812, invoiced Rs. 20,000, paid Rs. 20,300, overpaid by Rs. 300."}
+  ],
+  "email_evaluation_criteria": [
+    "Uses the selected language and a polite, clear subject and body.",
+    "Uses the verified supplier, invoice, amounts and discrepancy direction.",
+    "Asks the supplier to review and confirm the discrepancy.",
+    "Includes a credit note only when verified and applied.",
+    "Contains no invented details, deadlines or commitments."
+  ]
+}

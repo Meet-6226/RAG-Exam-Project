@@ -1,0 +1,14 @@
+invoice_id,supplier_name,invoice_date,invoice_amount,status
+INV981,Shivneri Grain Traders,2026-11-01,24800,Open
+INV981,Krishna Dairy,2026-11-01,18350,Open
+INV981,Konkan Agro,2026-11-02,31400,Open
+PKG1200,Pragati Packaging,2026-11-02,14600,Open
+INV1204,Western Oil Mills,2026-11-03,53100,Open
+INV1301,Sahyadri Foods,2026-11-03,53100,Open
+INV721,Satara Spice Co,2026-11-04,12500,Open
+INV812,Nashik Produce,2026-11-04,20000,Open
+INV-555,Pune Stationers,2026-11-05,7600,Open
+INV-00555,Pune Stationers,2026-11-06,8150,Open
+INV2091,Deccan Pulses,2026-11-06,30000,Open
+INV915,Amba Tea Distributors,2026-11-07,15400,Open
+INV509,Shree Cold Storage,2026-11-07,18000,Open

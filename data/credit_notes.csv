@@ -1,0 +1,3 @@
+credit_note_id,supplier_name,invoice_id,amount,reason
+CN-44,Sahyadri Foods,INV1301,800,Returned grocery stock
+CN-51,Amba Tea Distributors,INV915,400,Damaged tea tins
